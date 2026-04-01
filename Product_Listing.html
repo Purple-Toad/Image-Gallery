@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+    <link rel="stylesheet" href="Normalize.css">
+    <link rel="stylesheet" href="css/Product_Listing.css">
+    <link rel="Web_Page" href="Home_Site.html">
+    <link rel="Web_Page" href="Cart_Listing.html">
+    <link rel="Web_Page" href="Checkout.html">
+</head>
+<body>
+    <header>
+        <p class="empty"></p> <!--The two "p" containers are for the empty space for lining it up like the plan-->
+        <h1 class="top">Home, check out, about us, orders etc.</h1>
+        <p class="gap"></p>
+        <h4 class="cart">Cart # of items: </h4>
+    </header>
+    <nav>
+        <h3 class="history">Recomended items/previously viewed items</h3>
+    </nav>
+    <main>
+        <div class="Gallery">
+            <div class="gallery">
+                <figure class="main-image">
+                    <img id="mainImage" src="Images/image.png" alt="Main Image">
+                    <figcaption>Click a thumbnail below to view the image</figcaption>
+                </figure>
+                <div class="thumbnails"> <!--Changed images to not be the same to easily see if gallary is working right-->
+                    <img id="thumb1" src="Images/image.png" alt="Red Toad"> <!--Image 1 is also the main-->
+                    <img id="thumb2" src="Images/Bule_Paper_Toad.jpg" alt="Blue Toad">
+                    <img id="thumb3" src="Images/Green_Paper_Toad.png" alt="Green Toad">
+                    <img id="thumb4" src="Images/Purple_Paper_Toad.jpg" alt="Purple Toad">
+                </div>
+            </div>
+        </div>
+        <div class="Name_And_Discription">
+            <h2 id="itemName">Product Name</h2>
+            <p id="itemDescription">Discription</p>
+            <p id="itemPrice">Price</p>
+        </div>
+        <div class="btn">
+            <button class="btnAddToCart">Add To Cart</button>
+        </div>
+    </main>
+    <script src="Product_Listing.js"></script>
+    <!-- <script src="script.js"></script> -->
+</body>
+</html>

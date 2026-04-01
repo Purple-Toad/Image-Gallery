@@ -1,0 +1,93 @@
+main{ /*This grid works*/
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas: 
+    "hi ga nd"
+    "hi ga nd"
+    "hi ga nd"
+    "hi bt nd";
+}
+header{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-areas: 
+    "em em tp tp tp gp ct";
+}
+.top{
+    grid-area: tp;
+    text-align: center;
+}
+.cart{
+    grid-area: ct;
+    text-align: right;
+    margin-right: 10px;
+}
+.empty{
+    grid-area: em;
+}
+.gap{
+    grid-area: gp;
+}
+.Gallery{
+    grid-area: ga;
+}
+.Name_And_Discription{
+    grid-area: nd;
+}
+.btn{
+    grid-area: bt;
+    padding-top: 10px;
+}
+button{
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.History{ /*Not sure how to get it to go vertically*/
+    grid-area: hi;
+}
+h1{
+    text-align: center;
+}
+h4{
+    text-align: right;
+}
+h3{
+    flex-wrap: wrap;
+}
+
+.gallery {
+    max-width: 200px;
+    text-align: center;
+}
+
+.main-image img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.thumbnails img {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.thumbnails img:hover {
+    transform: scale(1.1);
+    border-color: #007BFF;
+}
+
+.btnAddToCart{
+    cursor: pointer;
+}
